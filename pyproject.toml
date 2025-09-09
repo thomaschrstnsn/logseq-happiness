@@ -1,0 +1,7 @@
+[project]
+name = "logseq-happiness"
+version = "0.1.0"
+description = "Analyze happiness scores from Logseq journal files"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.5.0", "pandas>=2.0.0"]
